@@ -17,7 +17,7 @@ Read these from the request. Use the default for anything not given, and state t
 |---|---|
 | Topic (required) | e.g. "AI", "semiconductors", "EVs", "gaming industry" |
 | Period | Last 24 hours (or what the user says, e.g. "this week") |
-| Number of stories | Aim for 5, max 8. If fewer are verified, make fewer |
+| Number of stories | Aim for 5, max 8. If fewer are verified, make fewer. If the period yields fewer than 3, tell the user and suggest a longer period (e.g. "last 3 days") before rendering; when nobody can answer, keep the period and say so in the report |
 | Language | The user's language (`ko` or `en`). "Also in English" → add an `en` set with the same facts |
 | Must include | e.g. "at least 2 Korea-related stories". Always honor user constraints |
 | Brand | Small label on top of the cards. Default: the topic name |

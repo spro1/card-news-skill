@@ -77,12 +77,14 @@ def hero(it, t):
     return f'<div class="fill" style="flex:none;height:220px;padding:0 48px;display:flex;align-items:center;justify-content:space-between;gap:24px">{left}{ic}</div>'
 
 def cover(d, t):
-    n = len(d["items"]); fs = 36 if n <= 5 else 31; pad = 22 if n <= 5 else 14
+    n = len(d["items"]); fs = 40 if n <= 3 else (36 if n <= 5 else 31); pad = 30 if n <= 3 else (22 if n <= 5 else 14)
+    # Few stories: size the list box to its content instead of stretching it to fill the card.
+    box = "flex:none;padding:24px 48px" if n <= 3 else "flex:1 1 0;min-height:0;padding:16px 48px;display:flex;flex-direction:column;justify-content:center"
     rows = "".join(f'<div class="row" style="align-items:center;padding:{pad}px 0;font-size:{fs}px"><span class="tint" style="font-weight:800;width:64px;flex:none">{i+1:02d}</span><span style="font-weight:700">{e(it["name"])}</span></div>' for i, it in enumerate(d["items"]))
     sub = f'<p class="sec" style="font-size:34px;margin-top:-12px">{e(d["cover"]["subtitle"])}</p>' if d["cover"].get("subtitle") else ""
     return page(t, f"""<div class="top"><span>{e(d.get('brand',''))}</span><span class="sec">{e(d.get('meta',''))}</span></div>
 <h1>{e(d['cover']['title'])}</h1>{sub}
-<div class="fill" style="flex:1 1 0;min-height:0;padding:16px 48px;display:flex;flex-direction:column;justify-content:center">{rows}</div>
+<div class="fill" style="{box}">{rows}</div>
 <div class="foot"><span class="sec">{e(d.get('handle',''))}</span></div>""")
 
 def item(d, i, l, t):
