@@ -71,7 +71,7 @@ Every set is a cover, one card per story, and a closing card.
 /plugin install card-news-maker@card-news-skill
 ```
 
-**Claude apps (claude.ai / desktop)** — download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip) and upload it under **Settings → Capabilities → Skills**.
+**Claude apps (claude.ai / desktop)** — download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/raw/main/dist/card-news-maker.zip) and upload it under **Settings → Capabilities → Skills**.
 
 Then ask:
 
@@ -125,7 +125,7 @@ Either way, Claude installs Playwright and the icon set on the first run (see [R
 
 ### Claude apps (claude.ai / desktop)
 
-1. Download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip) from the latest release.
+1. Download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/raw/main/dist/card-news-maker.zip).
 2. Open **Settings → Capabilities → Skills** and upload the zip.
 3. Ask for card news in any chat. Code execution must be turned on.
 

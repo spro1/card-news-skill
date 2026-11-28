@@ -71,7 +71,7 @@
 /plugin install card-news-maker@card-news-skill
 ```
 
-**Claude 앱 (claude.ai / 데스크톱)**: [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip)을 받아 **설정 → 기능 → 스킬**에서 업로드해요.
+**Claude 앱 (claude.ai / 데스크톱)**: [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/raw/main/dist/card-news-maker.zip)을 받아 **설정 → 기능 → 스킬**에서 업로드해요.
 
 그다음 이렇게 요청해요.
 
@@ -125,7 +125,7 @@ cp -r card-news-skill/skills/card-news-maker ~/.claude/skills/
 
 ### Claude 앱 (claude.ai / 데스크톱)
 
-1. 최신 릴리스에서 [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip)을 내려받아요.
+1. [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/raw/main/dist/card-news-maker.zip)을 내려받아요.
 2. **설정 → 기능 → 스킬**에서 zip을 업로드해요.
 3. 아무 대화에서나 카드뉴스를 요청해요. 코드 실행 기능이 켜져 있어야 해요.
 
