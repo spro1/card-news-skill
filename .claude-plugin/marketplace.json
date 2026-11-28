@@ -1,0 +1,14 @@
+{
+  "name": "card-news-skill",
+  "owner": { "name": "spro1", "url": "https://github.com/spro1" },
+  "metadata": { "description": "Card News Maker skill for Claude" },
+  "plugins": [
+    {
+      "name": "card-news-maker",
+      "source": "./",
+      "description": "Turn any topic into a fact-checked Instagram card-news set (1080x1350 PNG) with a caption and a fact-check sheet. EN/KO.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

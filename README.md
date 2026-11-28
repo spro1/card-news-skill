@@ -64,18 +64,22 @@ Every set is a cover, one card per story, and a closing card.
 
 ## Quick start
 
-```bash
-git clone https://github.com/spro1/card-news-skill.git
-cp -r card-news-skill/skills/card-news-maker ~/.claude/skills/
-cd ~/.claude/skills/card-news-maker && npm install lucide-static@0.460.0
-pip install playwright && python3 -m playwright install chromium
+**Claude Code** — two commands, no cloning:
+
+```
+/plugin marketplace add spro1/card-news-skill
+/plugin install card-news-maker@card-news-skill
 ```
 
-Then, in Claude Code:
+**Claude apps (claude.ai / desktop)** — download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip) and upload it under **Settings → Capabilities → Skills**.
+
+Then ask:
 
 ```
 Make card news about semiconductors
 ```
+
+On the first run Claude installs Playwright and the icon set by itself.
 
 ## Installation
 
@@ -95,20 +99,35 @@ Install the Korean font:
 
 ### Claude Code
 
-Copy the skill into your personal skills folder (or `.claude/skills/` inside a project to share it with your team):
+**Plugin (recommended).** Add this repository as a plugin marketplace and install the skill:
 
-```bash
-cp -r skills/card-news-maker ~/.claude/skills/
-cd ~/.claude/skills/card-news-maker
-npm install lucide-static@0.460.0
-pip install playwright && python3 -m playwright install chromium
+```
+/plugin marketplace add spro1/card-news-skill
+/plugin install card-news-maker@card-news-skill
 ```
 
-Claude picks the skill up automatically when you ask for card news.
+On Claude Code 2.1.275 or later you can do it in one step:
+
+```
+/plugin install card-news-maker --marketplace spro1/card-news-skill
+```
+
+From a terminal, the same commands are `claude plugin marketplace add spro1/card-news-skill` and `claude plugin install card-news-maker@card-news-skill`. Update later with `/plugin marketplace update card-news-skill`.
+
+**Manual copy.** Copy the skill into your personal skills folder (or `.claude/skills/` inside a project to share it with your team):
+
+```bash
+git clone https://github.com/spro1/card-news-skill.git
+cp -r card-news-skill/skills/card-news-maker ~/.claude/skills/
+```
+
+Either way, Claude installs Playwright and the icon set on the first run (see [Requirements](#requirements)). You only need to install the Korean font yourself.
 
 ### Claude apps (claude.ai / desktop)
 
-Zip the `skills/card-news-maker` folder and upload it under **Settings → Capabilities → Skills**. The skill installs its own dependencies when it runs.
+1. Download [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip) from the latest release.
+2. Open **Settings → Capabilities → Skills** and upload the zip.
+3. Ask for card news in any chat. Code execution must be turned on.
 
 ## Usage
 

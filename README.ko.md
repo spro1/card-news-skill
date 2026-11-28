@@ -64,18 +64,22 @@
 
 ## 빠른 시작
 
-```bash
-git clone https://github.com/spro1/card-news-skill.git
-cp -r card-news-skill/skills/card-news-maker ~/.claude/skills/
-cd ~/.claude/skills/card-news-maker && npm install lucide-static@0.460.0
-pip install playwright && python3 -m playwright install chromium
+**Claude Code**: 저장소를 받을 필요 없이 명령 두 줄이면 돼요.
+
+```
+/plugin marketplace add spro1/card-news-skill
+/plugin install card-news-maker@card-news-skill
 ```
 
-그다음 Claude Code에서:
+**Claude 앱 (claude.ai / 데스크톱)**: [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip)을 받아 **설정 → 기능 → 스킬**에서 업로드해요.
+
+그다음 이렇게 요청해요.
 
 ```
 반도체로 카드뉴스 만들어줘
 ```
+
+처음 실행할 때 Playwright와 아이콘은 Claude가 알아서 설치해요.
 
 ## 설치
 
@@ -95,20 +99,35 @@ pip install playwright && python3 -m playwright install chromium
 
 ### Claude Code
 
-스킬을 개인 스킬 폴더에 복사해요. 팀과 같이 쓰려면 프로젝트 안의 `.claude/skills/`에 넣으면 돼요.
+**플러그인으로 설치 (추천)**: 이 저장소를 플러그인 마켓플레이스로 추가하고 스킬을 설치해요.
 
-```bash
-cp -r skills/card-news-maker ~/.claude/skills/
-cd ~/.claude/skills/card-news-maker
-npm install lucide-static@0.460.0
-pip install playwright && python3 -m playwright install chromium
+```
+/plugin marketplace add spro1/card-news-skill
+/plugin install card-news-maker@card-news-skill
 ```
 
-카드뉴스를 요청하면 Claude가 이 스킬을 알아서 불러와요.
+Claude Code 2.1.275 이상이면 한 줄로도 돼요.
+
+```
+/plugin install card-news-maker --marketplace spro1/card-news-skill
+```
+
+터미널에서는 `claude plugin marketplace add spro1/card-news-skill`, `claude plugin install card-news-maker@card-news-skill`로 같은 작업을 해요. 나중에 업데이트하려면 `/plugin marketplace update card-news-skill`을 실행해요.
+
+**직접 복사**: 스킬을 개인 스킬 폴더에 복사해요. 팀과 같이 쓰려면 프로젝트 안의 `.claude/skills/`에 넣으면 돼요.
+
+```bash
+git clone https://github.com/spro1/card-news-skill.git
+cp -r card-news-skill/skills/card-news-maker ~/.claude/skills/
+```
+
+어느 방법이든 Playwright와 아이콘은 첫 실행 때 Claude가 설치해요([필요한 것](#필요한-것) 참고). 한글 폰트만 직접 설치하면 돼요.
 
 ### Claude 앱 (claude.ai / 데스크톱)
 
-`skills/card-news-maker` 폴더를 zip으로 묶어 **설정 → 기능 → 스킬**에서 업로드해요. 필요한 패키지는 스킬이 실행할 때 직접 설치해요.
+1. 최신 릴리스에서 [`card-news-maker.zip`](https://github.com/spro1/card-news-skill/releases/latest/download/card-news-maker.zip)을 내려받아요.
+2. **설정 → 기능 → 스킬**에서 zip을 업로드해요.
+3. 아무 대화에서나 카드뉴스를 요청해요. 코드 실행 기능이 켜져 있어야 해요.
 
 ## 사용법
 
