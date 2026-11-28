@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+card-news/
+out/
+*.html
+.DS_Store

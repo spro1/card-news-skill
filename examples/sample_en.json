@@ -1,0 +1,126 @@
+{
+  "lang": "en",
+  "series": "news",
+  "brand": "My Card News",
+  "meta": "Nov 28 (Sat)",
+  "handle": "@your_handle",
+  "cover": {
+    "title": "Today in\nIT & AI"
+  },
+  "items": [
+    {
+      "name": "Korea’s AI policy forum makes 4 proposals",
+      "category": "Policy · Korea",
+      "icon": "landmark",
+      "stat": "4 issues",
+      "stat_label": "Policy proposal topics",
+      "body": "Korea’s Ministry of Science and ICT and KISDI held a public session of the AI Social Policy Forum. Speakers proposed policies on training-data copyright, labeling AI-generated content, job transitions, and youth protection. One idea: vary labels by how much AI was involved.",
+      "facts": [
+        [
+          "Held",
+          "Nov 26, 2026, Seoul"
+        ],
+        [
+          "Members",
+          "40 members, 18 experts"
+        ],
+        [
+          "Next",
+          "Input for AI social policy"
+        ]
+      ],
+      "sources": [
+        "MSIT press release",
+        "Money Today"
+      ],
+      "short": "Policy"
+    },
+    {
+      "name": "OpenAI fixes GPT-6.2 usage billing",
+      "category": "AI · Services",
+      "icon": "wallet",
+      "stat": "40% faster",
+      "stat_label": "Astra limits reached",
+      "body": "OpenAI said GPT-6.2 Astra and Sol usage had been undercounted for most users. With the fix, the same work now hits plan limits sooner. Past usage won’t be charged, and paid users get one usage reset as an apology.",
+      "facts": [
+        [
+          "Launched",
+          "Nov 17, 2026"
+        ],
+        [
+          "Fix announced",
+          "Nov 26 (US)"
+        ],
+        [
+          "Sol",
+          "Limits hit 25% faster"
+        ],
+        [
+          "Reset for",
+          "Go, Plus, Pro, Business"
+        ]
+      ],
+      "sources": [
+        "The Next Web",
+        "Decrypt",
+        "gHacks"
+      ],
+      "short": "Limits"
+    },
+    {
+      "name": "Google tightens AI agent access to Workspace",
+      "category": "AI · Work tools",
+      "icon": "lock",
+      "stat": "Feb 1, 2027",
+      "stat_label": "Agent access rules take effect",
+      "body": "Google made Workspace MCP servers and the Workspace CLI generally available. AI agents connecting to Gmail, Drive, Docs and other apps must use these routes instead of REST APIs. Each request is checked against org permissions and data rules.",
+      "facts": [
+        [
+          "Announced",
+          "Nov 25, 2026"
+        ],
+        [
+          "Billing",
+          "Apr 1, 2027 (external agents)"
+        ],
+        [
+          "Apps",
+          "Gmail, Drive and 6 more"
+        ]
+      ],
+      "sources": [
+        "Google Workspace blog"
+      ],
+      "short": "Agent rules"
+    },
+    {
+      "name": "FCC approves SpaceX orbital data centers",
+      "category": "AI · Infrastructure",
+      "icon": "rocket",
+      "stat": "Up to 1M",
+      "stat_label": "satellites authorized",
+      "body": "The US Federal Communications Commission conditionally authorized SpaceX’s Starmind satellites, which run AI computing in orbit. Part of the request was deferred, and missing deployment deadlines voids the approval.",
+      "facts": [
+        [
+          "Approved",
+          "Nov 25, 2026 (US)"
+        ],
+        [
+          "First satellite",
+          "By Nov 2033"
+        ],
+        [
+          "All deployed",
+          "By Nov 2040"
+        ]
+      ],
+      "sources": [
+        "Aviation Week",
+        "Quartz"
+      ],
+      "short": "Satellites"
+    }
+  ],
+  "next": "See you tomorrow morning.",
+  "accent": "#007AFF"
+}
